@@ -1,0 +1,3 @@
+"""
+InfluConnect Django project package.
+"""
